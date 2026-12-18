@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-CN" data-type="product">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no">
+<meta name="page-type" content="product"><meta name="site-kind" content="gaming">
+<link rel="icon" href="data:,"><title>吼出绝招！睡梦森林</title>
+<link rel="stylesheet" href="style.css">
+<body>
+<canvas id="arena"></canvas>
+<header data-enter>
+<div class="hp"><div><b>1P</b> 赤焰 <strong>100</strong></div><section><i></i></section></div>
+<div id="round">ROUND<em>01</em></div>
+<div class="hp blue"><div><b>2P</b> 霜刃 <strong>100</strong></div><section><i></i></section></div>
+</header>
+<aside>
+<button id="help" aria-label="玩法说明">?</button>
+<button id="sound" aria-label="切换音效"><svg viewBox="0 0 24 24"><path d="M3 9H7L13 4V20L7 15H3Z" fill="currentColor"/><path d="M16 8Q20 12 16 16 M19 5Q25 12 19 19" fill="none" stroke="currentColor" stroke-width="2"/></svg></button>
+</aside>
+<div id="marker">1P</div>
+<div id="hit"></div>
+<main data-enter>
+<div id="status" role="status"></div><span id="crowd"></span>
+<div id="prompt"><div id="difficulty"></div><div id="spell" aria-live="polite"></div></div>
+<button id="mic"><svg viewBox="0 0 24 24"><rect x="9" y="2" width="6" height="13" rx="3"/><path d="M5 10A7 7 0 0 0 19 10 M12 17V22 M8 22H16" fill="none" stroke="currentColor" stroke-width="2.5"/></svg><span>开启麦克风</span></button>
+<div id="meter"><div></div><i></i></div>
+<div id="hint">大声念出这句话 · 每喊醒一只加 5 分</div>
+</main>
+<dialog><form method="dialog"><h1>吼出绝招！</h1><p>两人共用一支麦克风，轮流出招。开启时请安静一秒，让游戏测量底噪。</p><p>每回合只给一句咒语。按住黄色按钮或空格键，大声念完整句，念完松开。音量要持续越过白线。双方在同一轮的难度相同。</p><p>读音正确且音量达标才得分。每颗星 15 分，每叫醒一只动物再加 5 分，满分 100 分。伤害为分数的 40%，先把对手打到 0 点获胜。</p><p>按普通话拼音判定，不分声调。读错或太轻得 0 分，然后换人。换人后动物重新睡着。</p><p>只在本机识别，不保存录音。如果房间太吵，请靠近麦克风，适度发声。</p><button id="reset" value="reset">重开并重新测噪</button><button value="ok">知道了</button></form></dialog>
+<script type="module" src="game.js?v=1"></script>
+</body></html>
